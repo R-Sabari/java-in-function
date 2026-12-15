@@ -1,0 +1,15 @@
+import java.util.*;
+class Main{
+  static void add(int a,int b)
+  {
+    int sum=a+b;
+    System.out.print(sum);
+  }
+  public static void main(String []args)
+  {
+    Scanner sc=new Scanner(System.in);
+    int x=sc.nextInt();
+    int y=sc.nextInt();
+    add(x,y);
+  }
+}
